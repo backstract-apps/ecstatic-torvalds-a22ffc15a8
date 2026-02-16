@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ecstatic-torvalds-a22ffc15a8-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: ecstatic-torvalds-a22ffc15a8
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
